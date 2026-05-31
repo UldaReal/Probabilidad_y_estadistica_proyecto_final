@@ -1,0 +1,106 @@
+/*
+Estilo de body:
+-tipo de fuente
+-color de fuente
+-margen
+-padding (separacion dentro del bloque)
+-color del bloque
+*/
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 40px 20px;
+    color: #2c3e50;
+}
+/*
+Estilo de h1
+-centrado
+-tamanio de la fuente
+-margen de arriba
+-color
+*/
+h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+/*
+Estilo del subtitulo
+-alineado al centro
+-tamanio de la fuente
+-color
+-separacion de arriba
+*/
+.subtitle {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #7f8c8d;
+    margin-bottom: 40px;
+}
+/*
+Estilo de los botones (Contenedor)
+-tipo de display (que se mueva al mover la pagina)
+-columnas (autoajustables dependiendo el dispositivo)
+-separacion entre botones
+-altura maxima
+-margen
+*/
+.grid-temas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/*
+Estilo de los botones (boton individual)
+- fondo
+-separacion de dentro
+-borde
+-sombra
+-sin decoracion
+-color
+-tamanio de la fuente
+-tamanio de la fuente (escala)
+-alineado al centro
+-transicion
+-borde, tamanio y color
+-tipo de desplazamiento al mover la pagina
+-items alineados al centro
+-justificado al centro
+*/
+.card-tema {
+    background: #ffffff;
+    padding: 25px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    text-decoration: none;
+    color: #34495e;
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+    border: 1px solid #e2e8f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 60px;
+}
+/*
+Estilo de los botones (boton individual al pasar el mouse por encima)
+-desplazamiento hacia abajo
+-sombra
+-cambia el color de fondo del boton
+-cambia el color del texto
+cambia el color del borde
+*/
+.card-tema:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(52, 152, 219, 0.15);
+    background-color: #3498db;
+    color: #ffffff;
+    border-color: #3498db;
+}

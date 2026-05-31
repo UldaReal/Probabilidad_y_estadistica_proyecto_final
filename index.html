@@ -1,0 +1,46 @@
+<!DOCTYPE html> <!--Tipo de documento-->
+<html lang="es"> <!--Idioma-->
+
+<!--Header que contiene la infomacion principal de como hacer la pagina index.html-->
+<head>
+    <meta charset="UTF-8"><!--Tipo de procesamiento de caracteres-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><!--Escala-->
+    <title>Módulos de Probabilidad</title><!--Titulo de la pagina web-->
+    <link rel="stylesheet" href="estilos-index.css"> <!--Enlazamiento del css-->
+</head>
+
+<!--Body contenedor de toda la logica index-->
+<body>
+    <h1>Proyecto de Probabilidad y Estadística</h1><!--Titulo principal-->
+    <p class="subtitle">Selecciona un tema</p><!--Breve descripcion de lo que es la pagina-->
+    <div id="grid-temas" class="grid-temas"></div> <!--Creacionde un contenedor que va a tener todos los temas como botones con un id y una clase para que sea mas facil acceder desde el css-->
+    <!--Creamos un breve javascript para saber que debe cargar, se especifica más en la documentacion-->
+    <script>
+        //Lee el archivo pero no sabe que es un json
+        fetch('datos.json')
+            //Aqui le indicamos que lo convierta a json
+            .then(response => response.json())
+            .then(data => {
+                //Obtenemos el grid (div/contenedor) con el id que le habiamos puesto
+                const grid = document.getElementById('grid-temas');
+                //La data es un arreglo que contiene los items necesarios, por eso lo recorremos con un forEach
+                data.forEach(item => {
+                    //Creamos un contenedor "temporal" de tipo enlace
+                    const card = document.createElement('a');
+                    //Le decimos que la direccion va a ser la misma direccion que tiene pero le concadenamos el id dependiendo del tema
+                    card.href = `tema.html?id=${item.id}`;
+                    //El tipo de clase que nos va servir para el css
+                    card.className = 'card-tema';
+                    //Le ponemos el texto que debe llevar
+                    card.innerText = item.tema;
+                    //Y le asignamos como padre al contenedor que habiamos creado
+                    grid.appendChild(card);
+                });
+            })
+            //Atrapamos cualquier error extraño y lo mandamos a consola para saber que paso
+            .catch(err => {
+                console.error("Error cargando el menú principal:", err);
+            });
+    </script><!--Fin del script-->
+</body><!--Fin del body-->
+</html><!--Fin del html-->

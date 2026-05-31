@@ -1,0 +1,232 @@
+/*
+Estiño del body
+- tipo de texto
+-altura de la linea
+-color de fondo
+-color del texto
+-margen
+-separacion dentro del body
+*/
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7f6;
+    color: #2c3e50;
+    margin: 0;
+    padding: 20px;
+}
+/*
+Disenio de los contenedores
+-altura maxima
+-margen
+-color de fondo
+-separacion dentro del contenedor
+-borde
+-sombra 
+*/
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+/*
+Disenio del boton volver
+-display
+-margen
+-color
+-decoracion del texto
+-transicion
+*/
+.btn-volver {
+    display: inline-block;
+    margin-bottom: 25px;
+    color: #3498db;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+/*
+Cuando se pase el mouse por encima
+-cambiar el color
+*/
+.btn-volver:hover {
+    color: #2980b9;
+}
+/*
+Disenio del h1
+- tamanio de la fuente
+-color
+-margen
+-borde
+-separacion
+*/
+h1 {
+    font-size: 2.2rem;
+    color: #2c3e50;
+    margin-top: 0;
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 12px;
+}
+/*
+- tamanio de la fuente
+-color
+-margen por arriba
+-margen por abajo
+*/
+h2 {
+    font-size: 1.4rem;
+    color: #2980b9;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+/*
+Disenio de las diferentes secciones
+-Margen de abajo
+-separacion de dentro
+-el borde de la izquierda debe tener color para que se vea bonito
+-color de fondo
+-borde redondeado
+*/
+.section {
+    margin-bottom: 30px;
+    padding: 20px;
+    border-left: 4px solid #3498db;
+    background-color: #fcfcfc;
+    border-radius: 0 8px 8px 0;
+}
+
+/*
+Mismo formato que el de arriba
+-color de fondo
+-tipo de fuente
+-separacion dentro del bloque
+-alineacion del texto
+-tamanio de la fuente
+-estructura de la fuente
+-color de la fuente
+-margen
+*/
+.formula-box {
+    background-color: #ecf0f1;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 18px;
+    text-align: center;
+    font-size: 1.3rem;
+    font-weight: bold;
+    border-radius: 6px;
+    color: #c0392b;
+    margin-bottom: 15px;
+}
+/*
+Disenio del programa
+-color de fondo
+-color de fondo y grosor
+redondeado
+-separacion del contenido
+-color de separacion de la izquierda
+*/
+.interactive-program {
+    background-color: #e8f4f8;
+    border: 1px solid #aed6f1;
+    border-radius: 8px;
+    padding: 25px;
+    border-left: 4px solid #2980b9;
+}
+
+/*
+Estilos para los elementos interactivos generados por JS
+-anchura
+-margen
+-cursor
+*/
+input[type="range"] {
+    width: 100%;
+    margin: 10px 0 20px 0;
+    cursor: pointer;
+}
+
+input[type="number"] {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    color: #34495e;
+}
+/*
+Disenio de los botones
+-color de fondo
+-color
+-tipo de borde
+-separacion del conteido
+-cursor
+-borde
+-tamanio de la fuente
+-tipo de estructura de la fuente
+-transicion
+*/
+button {
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+/*
+Cuando se pasa el mouse por encima cambiar el color
+*/
+button:hover {
+    background-color: #27ae60;
+}
+/*
+
+*/
+.resultado {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #ffffff;
+    border-radius: 6px;
+    border: 1px dashed #3498db;
+    font-size: 1.1rem;
+    color: #2c3e50;
+}
+
+.resultado strong {
+    color: #27ae60;
+    font-size: 1.2rem;
+}
+/*Cosas extra que ocupa la generacion de los programas*/
+ul {
+    margin: 10px 0 0 0;
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+.btn-nav {
+    background-color: #34495e;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.btn-nav:hover {
+    background-color: #2c3e50;
+}
+
+.btn-nav.desactivado {
+    background-color: #bdc3c7;
+    cursor: not-allowed;
+    pointer-events: none;
+}

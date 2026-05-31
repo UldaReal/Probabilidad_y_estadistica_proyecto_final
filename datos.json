@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "tema": "Eventos Simples",
+    "definicion": "Un evento simple es un resultado específico o un subconjunto de un solo elemento dentro del espacio muestral de un experimento aleatorio.",
+    "formula": "P(E) = 1 / N",
+    "formulaInfo": "P(E): Probabilidad del evento simple único. N: Número total de resultados posibles en el espacio muestral.",
+    "ejemplo1": "Obtener un 'As de Corazones' al sacar una sola carta de una baraja estándar de 52 cartas.",
+    "ejemplo2": "Que salga exactamente el número 5 al lanzar un dado balanceado de seis caras.",
+    "programaInfo": "Ajusta el tamaño del espacio muestral (N) para ver cómo cambia la probabilidad de que ocurra un evento simple cualquiera."
+  },
+  {
+    "id": 2,
+    "tema": "Juego de Cartas (Eventos Simples)",
+    "definicion": "Simulación interactiva para calcular las probabilidades de eventos simples utilizando una baraja de juego clásica.",
+    "formula": "P(Carta) = Casos Favorables / 52",
+    "formulaInfo": "Casos Favorables: Cantidad de cartas en la baraja que cumplen con la condición elegida (ej. un valor específico).",
+    "ejemplo1": "La probabilidad de elegir el Rey de Bastos de una baraja española de 40 cartas es 1/40.",
+    "ejemplo2": "La probabilidad de sacar el 7 de Diamantes de una baraja inglesa es 1/52.",
+    "programaInfo": "Escribe el número/valor de la carta que crees que va a salir (del 1 al 13, donde 11=J, 12=Q, 13=K). ¡Veamos si la suerte y la probabilidad están de tu lado!"
+  },
+  {
+    "id": 3,
+    "tema": "Eventos Compuestos",
+    "definicion": "Un evento compuesto es aquel que se compone de dos o más eventos simples. Ocurre cuando combinamos múltiples características o resultados dentro de un experimento.",
+    "formula": "P(A o B) = n(A ∪ B) / N",
+    "formulaInfo": "n(A ∪ B): Total de resultados que cumplen con al menos una de las condiciones del evento compuesto. N: Espacio muestral total.",
+    "ejemplo1": "Al lanzar un dado, el evento 'obtener un número par' es compuesto porque incluye los eventos simples {2, 4, 6}.",
+    "ejemplo2": "Sacar una carta que sea de color 'Rojo' y al mismo tiempo sea una 'Figura' (J, Q, K).",
+    "programaInfo": "Configura una urna virtual añadiendo bolas de diferentes colores para calcular la probabilidad de eventos compuestos combinados."
+  },
+  {
+    "id": 4,
+    "tema": "Regla Aditiva (General)",
+    "definicion": "La regla aditiva nos permite calcular la probabilidad de que ocurra el evento A, el evento B o ambos a la vez en un experimento.",
+    "formula": "P(A ∪ B) = P(A) + P(B) - P(A ∩ B)",
+    "formulaInfo": "P(A ∪ B): Probabilidad de la unión (que ocurra A o B). P(A ∩ B): Probabilidad de la intersección (que ocurran al mismo tiempo).",
+    "ejemplo1": "Probabilidad de sacar un As o una carta de Corazones: P(As) + P(Corazones) - P(As de Corazones) = 4/52 + 13/52 - 1/52 = 16/52.",
+    "ejemplo2": "En un grupo, el 60% aprueba matemáticas, el 40% física y el 20% ambas. Probabilidad de aprobar alguna: 60% + 40% - 20% = 80%.",
+    "programaInfo": "Modifica las probabilidades individuales y su intersección para visualizar cómo se descuenta el área compartida."
+  },
+  {
+    "id": 5,
+    "tema": "Regla Aditiva para 2 Eventos",
+    "definicion": "Aplicación directa de la ley de adición enfocada exclusivamente en dos criterios o conjuntos de datos específicos.",
+    "formula": "P(A ∪ B) = P(A) + P(B) - P(A ∩ B)",
+    "formulaInfo": "Permite analizar la superposición de exactamente dos propiedades dentro de nuestro universo de datos.",
+    "ejemplo1": "Probabilidad de que un alumno juegue fútbol o baloncesto considerando a los que practican ambos.",
+    "ejemplo2": "Seleccionar un número al azar del 1 al 100 que sea múltiplo de 3 o múltiplo de 5.",
+    "programaInfo": "Mueve las barras deslizantes para cambiar los porcentajes de dos eventos y controlar su nivel de coincidencia."
+  },
+  {
+    "id": 6,
+    "tema": "Regla Aditiva para 3 Eventos",
+    "definicion": "Extensión de la regla aditiva cuando se analizan tres eventos simultáneos. Requiere sumar las probabilidades individuales, restar las intersecciones dobles y sumar la intersección triple.",
+    "formula": "P(A∪B∪C) = P(A) + P(B) + P(C) - P(A∩B) - P(A∩C) - P(B∩C) + P(A∩B∩C)",
+    "formulaInfo": "Se restan las áreas duplicadas de las parejas y se restituye el centro común de los tres conjuntos.",
+    "ejemplo1": "Calcular los clientes que compran el producto A, B o C en una tienda basándose en un diagrama de Venn de tres círculos.",
+    "ejemplo2": "Estudiantes inscritos en los talleres de Música, Pintura o Teatro.",
+    "programaInfo": "Calculadora automatizada para comprobar las complejas sumas y restas requeridas por tres conjuntos."
+  },
+  {
+    "id": 7,
+    "tema": "Regla Aditiva para 4 Eventos",
+    "definicion": "Generalización avanzada de la regla de adición para cuatro conjuntos independientes mediante el principio de inclusión-exclusión.",
+    "formula": "P(A∪B∪C∪D) = Suma(P_individuales) - Suma(P_dobles) + Suma(P_triples) - P(A∩B∩C∩D)",
+    "formulaInfo": "Suma de eventos individuales, menos combinaciones de parejas, más combinaciones de tríos, menos la coincidencia de los cuatro.",
+    "ejemplo1": "Análisis de canales de comunicación preferidos por usuarios entre 4 redes sociales distintas.",
+    "ejemplo2": "Control de fallas en una línea de producción con 4 estaciones de inspección automatizadas.",
+    "programaInfo": "Simulador numérico rápido para resolver la compleja ecuación matemática de la inclusión-exclusión de cuatro variables."
+  },
+  {
+    "id": 8,
+    "tema": "Probabilidad Condicional",
+    "definicion": "Es la probabilidad de que ocurra un evento A dado que ya ha sucedido otro evento B. Modifica el espacio muestral original reduciéndolo solo a los casos de B.",
+    "formula": "P(A | B) = P(A ∩ B) / P(B)",
+    "formulaInfo": "P(A|B): Probabilidad de A dado B. P(A ∩ B): Probabilidad de que ocurran ambos. P(B): Probabilidad del evento condicionante.",
+    "ejemplo1": "Probabilidad de sacar un As sabiendo de antemano que la carta que tienes en la mano es de color negro.",
+    "ejemplo2": "La probabilidad de que llueva por la tarde dado que la mañana amaneció completamente nublada.",
+    "programaInfo": "Modifica el tamaño de la condición impuesta (B) para notar gráficamente cómo cambia la expectativa del evento principal (A)."
+  },
+  {
+    "id": 9,
+    "tema": "Eventos Disjuntos / Mutuamente Excluyentes",
+    "definicion": "Dos o más eventos son disjuntos si no pueden ocurrir de forma simultánea. Su intersección es un conjunto vacío, por lo que no comparten ningún elemento.",
+    "formula": "Si P(A ∩ B) = 0  =>  P(A ∪ B) = P(A) + P(B)",
+    "formulaInfo": "Al no haber coincidencia posible, la regla aditiva se simplifica a la suma directa de las probabilidades.",
+    "ejemplo1": "Lanzar una sola moneda y que caiga 'Cara' y 'Cruz' al mismo tiempo es imposible.",
+    "ejemplo2": "Que una persona seleccionada al azar tenga 15 años y 40 años simultáneamente.",
+    "programaInfo": "Prueba experimental interactiva. Si intentas forzar una intersección entre dos eventos disjuntos, el sistema te mostrará por qué su valor es cero."
+  },
+  {
+    "id": 10,
+    "tema": "Regla Multiplicativa",
+    "definicion": "La regla multiplicativa se usa para hallar la probabilidad de que dos eventos ocurran en secuencia o de forma simultánea. Depende de si los eventos son independientes o dependientes.",
+    "formula": "P(A ∩ B) = P(A) · P(B | A)",
+    "formulaInfo": "P(A ∩ B): Probabilidad de que pase A y luego B. P(B|A): Probabilidad de B ajustada tras el resultado de A.",
+    "ejemplo1": "Sacar dos canicas rojas seguidas de una bolsa sin regresar la primera canica (evento dependiente).",
+    "ejemplo2": "Lanzar una moneda y sacar cara, y luego lanzar un dado y sacar 6 (eventos independientes: P(A ∩ B) = P(A) * P(B)).",
+    "programaInfo": "Interactúa con interruptores de dependencia para entender cómo la ocurrencia del primer evento altera los cálculos del segundo."
+  },
+  {
+    "id": 11,
+    "tema": "Juego de Cartas (Probabilidad Multiplicativa)",
+    "definicion": "Aplicación práctica lúdica para observar el efecto multiplicativo en extracciones consecutivas de cartas con o sin reemplazo.",
+    "formula": "P(C1 ∩ C2) = P(C1) · P(C2 | C1)",
+    "formulaInfo": "Calcula el riesgo o posibilidad acumulada de eventos sucesivos en un mazo real de cartas.",
+    "ejemplo1": "La probabilidad de sacar dos Ases seguidos sin regresar el primero a la baraja es: (4/52) * (3/51) = 0.45%.",
+    "ejemplo2": "Si regresas la carta (con reemplazo), la probabilidad es: (4/52) * (4/52) = 0.59%.",
+    "programaInfo": "Intenta sacar dos cartas de la misma figura seguidas. Podrás seleccionar si quieres regresar la primera carta a la baraja o no."
+  }
+]

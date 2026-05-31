@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="es"><head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Cargando Tema...</title><link rel="stylesheet" href="estilos-temas.css"></head>
+
+<body>
+    <div class="container">
+        
+        <a href="index.html" class="btn-volver">← Volver al Menú Principal</a><h1 id="titulo-tema">Cargando...</h1><div class="section">
+            <h2>Definición</h2><p id="definicion"></p>
+        </div>
+
+        <div class="section">
+            <h2>Fórmula Teórica</h2>
+            <div id="formula" class="formula-box"></div><p id="formula-info"></p></div>
+
+        <div class="section">
+            <h2>Ejemplos de Aplicación</h2>
+            <p><strong>Ejemplo 1:</strong> <span id="ejemplo1"></span></p>
+            <p><strong>Ejemplo 2:</strong> <span id="ejemplo2"></span></p>
+        </div>
+
+        <div class="section interactive-program">
+            <h2>Programa Interactivo</h2>
+            <p id="programa-info" style="color: #555; font-style: italic; margin-bottom: 15px;"></p>
+            
+            <div id="interface-dinamica"></div><div id="resultado-programa" class="resultado"></div></div>
+
+        <div class="nav-temas" style="display: flex; justify-content: space-between; margin-top: 40px; padding-top: 20px; border-top: 1px solid #eee;">
+            <a id="btn-anterior" class="btn-nav" href="#">← Tema Anterior</a>
+            <a id="btn-siguiente" class="btn-nav" href="#">Siguiente Tema →</a>
+        </div>
+    </div>
+
+    <script src="calculos.js"></script>
+</body>
+</html>
